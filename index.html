@@ -3,17 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio - Your Name</title>
+    <title>PixelatedOak | Web Developer</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
 </head>
 <body>
     <nav class="navbar">
         <div class="navbar-content">
-            <h2 class="logo">Portfolio</h2>
+            <h2 class="logo">PixelatedOak</h2>
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
+                <li><a href="#projects">Work</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
@@ -21,8 +22,8 @@
 
     <section id="home" class="hero">
         <div class="hero-content">
-            <h1>Hi, I'm a Self-Taught Developer</h1>
-            <p>I create beautiful and functional web experiences</p>
+            <h1>Building <span class="highlight">Digital Experiences</span></h1>
+            <p>Self-taught developer translating ideas into high-performance web applications.</p>
             <a href="#projects" class="cta-btn">View My Work</a>
         </div>
     </section>
@@ -31,22 +32,22 @@
         <div class="container">
             <h2>About Me</h2>
             <p>
-                I'm a 16-year-old self-taught developer passionate about web development. 
-                I've taught myself HTML, CSS, JavaScript, and modern web technologies. 
-                I love building projects that solve real problems and creating intuitive user experiences.
+                I'm a 16-year-old developer obsessed with how things work under the hood. 
+                I focus on writing clean, efficient code and building intuitive user interfaces 
+                using modern web technologies.
             </p>
             <div class="skills">
                 <div class="skill">
-                    <h3>Frontend</h3>
-                    <p>HTML5, CSS3, JavaScript, Responsive Design</p>
+                    <h3>Frontend Architecture</h3>
+                    <p>Semantic HTML5, Modern CSS3, Advanced JavaScript (ES6+)</p>
                 </div>
                 <div class="skill">
-                    <h3>Tools</h3>
-                    <p>Git, GitHub, VS Code, Browser DevTools</p>
+                    <h3>Developer Workflow</h3>
+                    <p>Git Version Control, Linux Understanding, Vite, Chrome DevTools</p>
                 </div>
                 <div class="skill">
-                    <h3>Concepts</h3>
-                    <p>DOM Manipulation, API Integration, LocalStorage</p>
+                    <h3>Core Concepts</h3>
+                    <p>State Management, RESTful API Integration, Responsive Design</p>
                 </div>
             </div>
         </div>
@@ -58,35 +59,35 @@
             <div class="projects-grid">
                 <div class="project-card">
                     <h3>Weather App</h3>
-                    <p>Real-time weather app using OpenWeatherMap API with beautiful UI</p>
+                    <p>Real-time forecast application interfacing with the OpenWeatherMap API, featuring dynamic UI updates based on climate conditions.</p>
                     <div class="tech-tags">
                         <span>JavaScript</span>
-                        <span>API</span>
-                        <span>CSS</span>
+                        <span>REST API</span>
+                        <span>CSS Grid</span>
                     </div>
-                    <a href="https://github.com/yourusername/weather-app" class="project-link">View Code →</a>
+                    <a href="https://github.com/pixelatedoak/weather-app" class="project-link">Source Code &rarr;</a>
                 </div>
 
                 <div class="project-card">
-                    <h3>Todo List App</h3>
-                    <p>Feature-rich todo app with filtering and localStorage persistence</p>
+                    <h3>Task Manager</h3>
+                    <p>Persistent task tracking application utilizing LocalStorage for data retention, custom filtering, and dynamic DOM manipulation.</p>
                     <div class="tech-tags">
                         <span>JavaScript</span>
                         <span>LocalStorage</span>
-                        <span>CSS</span>
+                        <span>Flexbox</span>
                     </div>
-                    <a href="https://github.com/yourusername/todo-app" class="project-link">View Code →</a>
+                    <a href="https://github.com/pixelatedoak/todo-app" class="project-link">Source Code &rarr;</a>
                 </div>
 
                 <div class="project-card">
-                    <h3>Snake Game</h3>
-                    <p>Classic Snake game built with Canvas API and vanilla JavaScript</p>
+                    <h3>Snake Engine</h3>
+                    <p>Grid-based logic game constructed entirely from scratch using the HTML5 Canvas API and vanilla JavaScript animation frames.</p>
                     <div class="tech-tags">
-                        <span>Canvas</span>
-                        <span>Game Dev</span>
-                        <span>JavaScript</span>
+                        <span>Canvas API</span>
+                        <span>Game Loop</span>
+                        <span>Algorithms</span>
                     </div>
-                    <a href="https://github.com/yourusername/snake-game" class="project-link">View Code →</a>
+                    <a href="https://github.com/pixelatedoak/snake-game" class="project-link">Source Code &rarr;</a>
                 </div>
             </div>
         </div>
@@ -94,18 +95,18 @@
 
     <section id="contact" class="contact">
         <div class="container">
-            <h2>Get In Touch</h2>
-            <p>I'd love to hear from you. Feel free to reach out!</p>
+            <h2>Let's Connect</h2>
+            <p>Currently open for new opportunities and collaborations.</p>
             <div class="contact-links">
-                <a href="https://github.com/yourusername" target="_blank" class="contact-btn">GitHub</a>
-                <a href="https://twitter.com/yourusername" target="_blank" class="contact-btn">Twitter</a>
-                <a href="mailto:your.email@example.com" class="contact-btn">Email</a>
+                <a href="https://github.com/pixelatedoak" target="_blank" rel="noopener noreferrer" class="contact-btn">GitHub</a>
+                <a href="https://twitter.com/pixelatedoak" target="_blank" rel="noopener noreferrer" class="contact-btn">X</a>
+                <a href="mailto:pixelatedoak@gmail.com" class="contact-btn">Email Me</a>
             </div>
         </div>
     </section>
 
     <footer>
-        <p>&copy; 2024 Your Name. All rights reserved.</p>
+        <p>&copy; <span id="current-year"></span> PixelatedOak. Built from scratch.</p>
     </footer>
 
     <script src="script.js"></script>
